@@ -112,6 +112,7 @@
 
 <h2>News</h2>
 <ul class="news">
+  <li><span class="date">Dec 2026</span> Submitted our review of blockchain RPC operational resilience to the Journal of Information Security and Applications.</li>
   <li><span class="date">Oct 2026</span> Submitted FAIR to AAMAS 2027.</li>
   <li><span class="date">Sep 2026</span> TA for Computer Networks and Operating Systems at Sharif this fall.</li>
   <li><span class="date">Jul 2026</span> Finished my B.Sc. at Sharif.</li>
@@ -124,7 +125,8 @@
 
 <section class="tab" id="research">
 <h2>Research</h2>
-<p><b>Fair routing for multi-agent traffic.</b> When many vehicles share a road network, the route chosen for one changes the delay of the others. In FAIR, every traveller should end up with roughly the same ratio of actual to predicted travel time. I built an event-driven traffic simulator and evaluated FAIR on road networks from Berlin, London and Shanghai against a Google Maps-style navigation baseline: under heavy congestion, FAIR cleared the network 2.5 to 10 times faster and made travel times more predictable. I also worked on the theory, extending the envy-freeness theorem and finding counterexamples to two early lemmas, which we then reformulated.</p>
+<p><b>Fair routing for multi-agent traffic.</b> When many vehicles share a road network, the route chosen for one changes the delay of the others. In FAIR, every traveller should end up with roughly the same ratio of actual to predicted travel time. I built an event-driven traffic simulator and evaluated FAIR on road networks from Berlin, London and Shanghai against a navigation-app baseline: under heavy congestion, FAIR cleared the network 2.5 to 10 times faster and made travel times more predictable. I also worked on the theory, strengthening the fairness theorem and contributing to the reformulation of two preliminary lemmas.</p>
+<p><b>Operational resilience of blockchain RPC services.</b> A review of how blockchain applications reach nodes through remote procedure call (RPC) services, with Go Ethereum (Geth) as the main case study. I co-developed a five-dimension capability model of RPC exposure, analyzed legacy Geth remote-API attacks and the shift to Clef external signing, and mapped defenses across the node, signer and provider layers.</p>
 <p><b>The Loop of the Rings.</b> A decentralized system in which participants cooperate in randomly formed rings and are checked by randomly chosen verification teams, with no central authority. I co-developed the Go simulator with Arshia Dadras and ran the simulation study: with at least 60% honest participants, the verification teams were right more than 90% of the time.</p>
 <p><b>Self-organizing cellular networks.</b> A survey of how 5G and 6G networks configure, optimize, heal and protect themselves. I wrote it with Ardalan Siavashpour, supervised by <a href="https://loop.frontiersin.org/people/545066/overview">Hossein Peyvandi</a> and <a href="https://scholar.google.com/citations?hl=en&amp;user=dr3xMzgAAAAJ">Masoumeh Azadegan</a>.</p>
 <p class="muted">Earlier, I simulated a decentralized drone network (FANET) with ant-colony-based cluster routing in NS-3 with <a href="https://scholar.google.com/citations?hl=en&amp;user=SVrMscYAAAAJ">Bardia Safaei</a>, and studied WebAssembly for systems acceleration with <a href="https://scholar.google.com/citations?user=3VedTqcAAAAJ&amp;hl=en">Gianni Antichi</a> at Politecnico di Milano (remote).</p>
@@ -133,9 +135,14 @@
 <section class="tab" id="papers">
 <h2>Papers</h2>
 <div class="paper">
-  <div class="title">FAIR: A Novel Envy-Free Multi-Agent Model for Traffic Systems</div>
+  <div class="title">FAIR: An Envy-Free Multi-Agent Model for Traffic Systems</div>
   <div>Arash Vaezi, Sepideh Niknejad, <b>Kasra Siavashpour</b>, Arshia Dadras</div>
   <div class="muted">Submitted to AAMAS 2027</div>
+</div>
+<div class="paper">
+  <div class="title">Operational Resilience of Blockchain Remote Procedure Call Services: Exposure, Authority Boundaries, and the Transition to External Signing</div>
+  <div>Sara Azarnoush, Amin Hashemi, Parsa Mohammadian, Leili Motahari, <b>Kasra Siavashpour</b>, Arash Vaezi (alphabetical order)</div>
+  <div class="muted">Submitted to the Journal of Information Security and Applications</div>
 </div>
 <div class="paper">
   <div class="title">A Comprehensive Survey of Self-Organizing Networks in Next-Generation Cellular Systems</div>
@@ -145,7 +152,7 @@
 <div class="paper">
   <div class="title">The Loop of the Rings: A Fully Decentralized Reliable Cooperative System</div>
   <div><b>Kasra Siavashpour</b>, with Arash Vaezi, Amir Daneshgar and Arshia Dadras (author order not final)</div>
-  <div class="muted">In preparation for FOCS 2027 &middot; <a href="https://arxiv.org/abs/2206.01121">arXiv preprint</a></div>
+  <div class="muted">In preparation for FOCS 2027 &middot; builds on the <a href="https://arxiv.org/abs/2206.01121">concept paper by Arash Vaezi and Amir Daneshgar</a> (arXiv)</div>
 </div>
 </section>
 
@@ -183,7 +190,7 @@
 <footer>
   <a href="mailto:kasra.siavashpour@gmail.com">kasra.siavashpour@gmail.com</a> &middot;
   <a href="mailto:kasra.siavashpour@sharif.edu">kasra.siavashpour@sharif.edu</a><br>
-  Last updated October 2026
+  Last updated December 2026
 </footer>
 
 <script>
